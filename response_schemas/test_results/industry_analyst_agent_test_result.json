@@ -1,0 +1,15 @@
+{
+  "agent_name": "Industry Analyst Agent",
+  "agent_id": "6970e488d6d0dcaec11182c3",
+  "test_message": "Analyze GTM patterns for B2B SaaS data integration platforms targeting mid-market enterprises in North America. Research competitor strategies, success metrics, and market entry benchmarks.",
+  "expected_purpose": "research",
+  "timestamp": "2026-01-21T14:40:58.979358",
+  "is_valid_json": false,
+  "validation_errors": [
+    "Response is not valid JSON: Expecting value: line 1 column 1 (char 0)"
+  ],
+  "actual_response": {
+    "raw_text": "litellm.BadRequestError: LLM Provider NOT provided. Pass in the LLM provider you are trying to call. You passed model=sonar-pro\n Pass model as E.g. For 'Huggingface' inference endpoints pass in `completion(model='huggingface/starcoder',..)` Learn more: https://docs.litellm.ai/docs/providers"
+  },
+  "raw_response": "litellm.BadRequestError: LLM Provider NOT provided. Pass in the LLM provider you are trying to call. You passed model=sonar-pro\n Pass model as E.g. For 'Huggingface' inference endpoints pass in `completion(model='huggingface/starcoder',..)` Learn more: https://docs.litellm.ai/docs/providers"
+}

@@ -1,0 +1,15 @@
+{
+  "agent_name": "GTM Strategy Manager",
+  "agent_id": "6970e50ad6d0dcaec11182f6",
+  "test_message": "{\"product_name\": \"CloudSync Pro\", \"product_type\": \"software\", \"product_description\": \"B2B SaaS platform for real-time cloud data synchronization across enterprise systems\", \"industry\": \"Enterprise Software\", \"sub_industry\": \"Data Integration\", \"target_market\": \"B2B\", \"geography\": \"North America\", \"customer_segments\": \"Mid-market and enterprise companies with 100-5000 employees\", \"business_stage\": \"Early-stage startup\", \"budget_range\": \"$50K-$200K\", \"timeline\": \"6 months\", \"team_size\": \"5-10 people\", \"competitors\": \"Zapier, MuleSoft, Informatica\", \"differentiation\": \"Real-time sync with zero-code setup, 10x faster than competitors\"}",
+  "expected_purpose": "manager",
+  "timestamp": "2026-01-21T14:44:47.039864",
+  "is_valid_json": false,
+  "validation_errors": [
+    "Response is not valid JSON: Expecting value: line 1 column 1 (char 0)"
+  ],
+  "actual_response": {
+    "raw_text": "I was unable to retrieve industry insights data from the Industry Analyst Agent due to a technical issue. Do you want to proceed with the GTM synthesis based only on the Channel & Pricing Strategy and the Implementation Roadmap, or should I retry fetching detailed industry and competitor insights?"
+  },
+  "raw_response": "I was unable to retrieve industry insights data from the Industry Analyst Agent due to a technical issue. Do you want to proceed with the GTM synthesis based only on the Channel & Pricing Strategy and the Implementation Roadmap, or should I retry fetching detailed industry and competitor insights?"
+}

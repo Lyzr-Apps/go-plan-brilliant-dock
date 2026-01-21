@@ -1,0 +1,65 @@
+{
+  "workflow_created": true,
+  "agents": [
+    {
+      "name": "Industry Analyst Agent",
+      "agent_id": "6970e488d6d0dcaec11182c3",
+      "type": "sub-agent",
+      "provider": "Perplexity",
+      "model": "sonar-pro",
+      "temperature": 0.3,
+      "top_p": 1,
+      "status": "created",
+      "has_response_schema": true,
+      "schema_tested": false
+    },
+    {
+      "name": "Channel & Pricing Strategist Agent",
+      "agent_id": "6970e4a6d6d0dcaec11182d6",
+      "type": "sub-agent",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.5,
+      "top_p": 0.95,
+      "status": "created",
+      "has_response_schema": true,
+      "schema_tested": true
+    },
+    {
+      "name": "Action Plan Generator Agent",
+      "agent_id": "6970e4c8d6d0dcaec11182e9",
+      "type": "sub-agent",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.4,
+      "top_p": 1,
+      "status": "created",
+      "has_response_schema": true,
+      "schema_tested": false
+    },
+    {
+      "name": "GTM Strategy Manager",
+      "agent_id": "6970e50ad6d0dcaec11182f6",
+      "type": "manager",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.4,
+      "top_p": 1,
+      "managed_agents": [
+        "6970e488d6d0dcaec11182c3",
+        "6970e4a6d6d0dcaec11182d6",
+        "6970e4c8d6d0dcaec11182e9"
+      ],
+      "status": "created",
+      "has_response_schema": true,
+      "schema_tested": false
+    }
+  ],
+  "total_agents": 4,
+  "manager_agents": 1,
+  "sub_agents": 3,
+  "workflow_nodes": 6,
+  "workflow_edges": 7,
+  "created_at": "2026-01-21T00:00:00Z",
+  "last_updated": "2026-01-21T00:00:00Z"
+}
